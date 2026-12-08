@@ -1,6 +1,6 @@
-# 🟣 ItemBay - 코딩테스트
+# JPA
 
-[![Gradle CI](https://github.com/rlawodnv2/itembay/actions/workflows/gradle-ci.yml/badge.svg)](https://github.com/rlawodnv2/itembay/actions/workflows/gradle-ci.yml)
+[![Gradle CI](https://github.com/rlawodnv2/itembay/actions/workflows/gradle-ci.yml/badge.svg)](https://github.com/rlawodnv2/jpa_studuy/actions/workflows/gradle-ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)]()  
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-blue)](https://spring.io/projects/spring-boot)  
 [![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)  
@@ -37,7 +37,7 @@ Spring Boot로 구현된 **REST API** 프로젝트입니다.
 
 ## 🔹 프로젝트 구조
 ```
-com.itembay.item
+com.jpaStuduy.item
 ├─ controller # REST API 컨트롤러
 ├─ domain # 엔티티, enum
 ├─ dto # 요청/응답 DTO
@@ -198,8 +198,8 @@ Optimistic Locking 테스트 포함
 
 # 🔹 실행 방법
 프로젝트 클론
-git clone https://github.com/rlawodnv2/itembay.git
-cd itembay
+git clone https://github.com/rlawodnv2/jpa_studuy.git
+cd jpa_studuy
 
 Gradle 빌드 및 실행
 ./gradlew bootRun
